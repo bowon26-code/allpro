@@ -3,13 +3,35 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#FAFAFA">
+<meta name="theme-color" content="#F97316">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="ALLPRO">
+<meta name="application-name" content="ALLPRO">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="icon-512.png">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23F97316'/%3E%3Cpath d='M10 21V13l6-3.5 6 3.5v8' fill='none' stroke='%23fff' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <title>올프로(ALLPRO) | 배합·원료 코디네이터 · GAA 취급</title>
 <meta name="description" content="올프로(ALLPRO) — 사료첨가제·원료 공급과 배합비 컨설팅. 고객사 기존 배합에 맞춘 조합을 설계하고, SCI/SCIE 논문 근거 자료와 사양시험을 거쳐 적용합니다. GAA(구아니디노아세트산) 취급, 상세 자료는 문의 시 제공.">
-<meta property="og:title" content="올프로(ALLPRO) — 배합·원료 코디네이터">
-<meta property="og:description" content="고객사 배합에 맞춘 첨가제·원료 조합 설계. 논문 근거 자료 먼저, 고객사 선택, 사양시험 확인 후 실배합 적용.">
+<meta property="og:site_name" content="올프로(ALLPRO)">
 <meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="올프로(ALLPRO) · 배합·원료 코디네이터">
+<meta property="og:description" content="배합비 컨설팅 · 첨가제·원료 조합 · GAA 취급 · 실무 기술 노트">
+<meta property="og:image" content="https://allpro-feed.netlify.app/og-allpro.jpg">
+<meta property="og:image:secure_url" content="https://allpro-feed.netlify.app/og-allpro.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="올프로(ALLPRO) — 배합·원료 코디네이터">
+<meta property="og:url" content="https://allpro-feed.netlify.app/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="올프로(ALLPRO) · 배합·원료 코디네이터">
+<meta name="twitter:description" content="배합비 컨설팅 · 첨가제·원료 조합 · GAA 취급 · 실무 기술 노트">
+<meta name="twitter:image" content="https://allpro-feed.netlify.app/og-allpro.jpg">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -969,6 +991,14 @@ html[lang="en"] body{letter-spacing:0}
   var fr = document.querySelector('.foot__right div');
   if (fr && yr !== 2026) fr.textContent = fr.textContent.replace('2026', String(yr));
 })();
+</script>
+<script>
+/* 홈 화면에 추가(PWA) 등록 — 네트워크 우선 캐시 */
+if ('serviceWorker' in navigator && location.protocol === 'https:') {
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('sw.js').catch(function () {});
+  });
+}
 </script>
 </body>
 </html>
