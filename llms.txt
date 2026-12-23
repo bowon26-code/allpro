@@ -1,0 +1,80 @@
+# 올프로(ALLPRO)
+
+> 올프로(ALLPRO)는 사료첨가제·원료 공급과 배합비 컨설팅을 함께 제공하는 배합·원료·첨가제 솔루션 파트너입니다. 고객사가 이미 쓰고 있는 배합을 출발점으로, 첨가제와 원료를 어떻게 조합할지 설계하고 SCI/SCIE 논문 근거 자료와 사양시험을 거쳐 적용합니다.
+
+- 웹사이트: https://allpro-feed.netlify.app/
+- 대표: 이보원 (Ph.D.)
+- 소재지: 경기도 시흥시 서울대학로264번길 26-16, 1007-R3호
+- 이메일: bowon26@gmail.com
+- 언어: 한국어 · English (사이트 상단 KR/EN 전환)
+
+## 올프로가 하는 일
+
+올프로(ALLPRO)는 제품을 먼저 정하지 않고, 고객사가 이미 쓰고 있는 배합과 원료 위에서 출발합니다.
+
+- **배합비 컨설팅** — 고객사 기존 배합의 영양 균형과 원가를 검토하고, 첨가제·원료를 더했을 때의 조합안을 여러 개 만들어 나란히 비교합니다.
+- **첨가제·원료 공급** — 조합안에 필요한 첨가제와 원료를 소싱해 공급합니다. 자사 제품명을 앞세우지 않고 고객사 배합에 맞는 조건으로 제안합니다.
+- **논문 근거 자료** — SCI/SCIE 논문으로 첨가제·원료의 초기 효능과 조합 근거를 정리해, 효과 크기와 시험 조건을 함께 제시합니다.
+- **사양시험 설계·연결** — 대학·농장 사양시험을 설계하고 연결합니다. 검증되지 않은 조합은 실배합에 넣지 않습니다.
+- **대상** — 배합사료 제조사 R&D·구매팀, 자체 배합을 운영하는 농장과 지역조합
+- **대상 축종** — 육성돈 · 자돈 · 산란계 · 육계
+
+## 협업 방식 (6단계)
+
+1. 현장 과제·여건 협의
+2. 조합안 설계
+3. 논문 근거 자료
+4. 고객사 검토·선택
+5. 사양시험
+6. 실배합 적용·공급
+
+각 단계는 문서로 남아 다음 단계의 판단 근거가 됩니다.
+
+## GAA (Guanidinoacetic Acid)
+
+- 올프로는 GAA (Guanidinoacetic Acid)를 취급합니다.
+- 상세 기술 자료 및 적용 상담은 문의 시 개별 제공합니다.
+- 문의: https://allpro-feed.netlify.app/#contact · bowon26@gmail.com
+
+## 기술 노트
+
+배합·원료·가공에서 판단이 갈리는 지점을 SCI/SCIE 논문 원문과 대조해 정리한 실무 기술 노트입니다. 수치는 원문 초록·본문에서 확인한 것만 씁니다.
+
+### [곱게 갈면 성적, 굵게 갈면 위 — 사료 입자도는 어느 쪽이 답일까](https://allpro-feed.netlify.app/note-01-feed-particle-size.html)
+
+- 대상: 육계 · 입자도·펠릿 · 2026.12 · 읽는 시간 약 6분
+- 요약: 2024년 육계 시험 세 편(1,800수·360수·2,860수)을 원문과 대조했습니다. 성적은 곱은 쪽, 위 자극은 굵은 쪽, 펠릿이 그 사이를 다시 바꿉니다.
+- 근거 논문:
+  - Rueda et al. Evaluation of particle size and feed form on performance, carcass characteristics, nutrient digestibility, and gastrointestinal tract development of broilers at 39 d of age. *Poultry Science* 103(3):103437 (2024). DOI: 10.1016/j.psj.2024.103437
+  - Ghasemi-Aghgonbad et al. The Interactive Impacts of Corn Particle Size and Conditioning Temperature on Performance, Carcass Traits, and Intestinal Morphology of Broiler Chickens. *Animals* 14(5):818 (2024). DOI: 10.3390/ani14050818
+  - Itani et al. The effect of increasing the level of oat hulls, extent of grinding and their interaction on the performance, gizzard characteristics and gut health of broiler chickens fed oat-based pelleted diets. *Animal Feed Science and Technology* 308:115858 (2024). DOI: 10.1016/j.anifeedsci.2023.115858
+
+### [난각은 밤에 만들어진다 — 칼슘을 언제, 어떤 형태로 줄 것인가](https://allpro-feed.netlify.app/note-02-eggshell-calcium.html)
+
+- 대상: 산란계 · 칼슘·피타아제 · 2026.12 · 읽는 시간 약 7분
+- 요약: 2023~2025년 산란계 시험 세 편(72수·560수·720수)을 원문 초록과 본문 표로 대조했습니다. 굵은 석회석이 난각을 올린 조건, 자정 급여가 움직인 지표, 피타아제가 이득을 옮긴 지점.
+- 근거 논문:
+  - Hervo et al. Effect of phytase and limestone particle size on mineral digestibility, performance, eggshell quality, and bone mineralization in laying hens. *Poultry Science* 102(5):102613 (2023). DOI: 10.1016/j.psj.2023.102613
+  - Waters et al. The response of laying hen production, performance, bone health, and inositol levels to limestone particle size ratios and phytase levels supplemented during the post-peak period (40–60 wk of age). *Journal of Applied Poultry Research* 33(2):100407 (2024). DOI: 10.1016/j.japr.2024.100407
+  - Salehi et al. Effects of Calcium Carbonate Particle Size, Phytase and Midnight Feeding on Performance, Egg and Bone Quality and Blood Parameters in Laying Hens. *Veterinary Medicine and Science* 11(2):e70248 (2025). DOI: 10.1002/vms3.70248
+
+### [섬유는 ‘불용성’과 ‘발효성’ 한 줄로 나뉘지 않는다 — 이유자돈에게 무엇을, 얼마나 줄 것인가](https://allpro-feed.netlify.app/note-03-piglet-fiber.html)
+
+- 대상: 이유자돈 · 식이섬유 · 2026.12 · 읽는 시간 약 8분
+- 요약: 2023~2024년 이유자돈 시험 세 편(40일령 60수, 28일령 192수, 모돈 45수·자돈 530수)을 원문 초록·본문 표로 대조했습니다. 사탕무박 0~8%의 SDF:IDF 비율, 치커리 발효성분을 더한 미세화 불용성 섬유, 미세섬유 셀룰로스(MFC)가 각각 움직인 지점.
+- 근거 논문:
+  - Feng et al. Effects of different ratios of soluble to insoluble dietary fiber on growth performance and intestinal health of piglets. *Animal Nutrition* 18:257–271 (2024). DOI: 10.1016/j.aninu.2024.05.005
+  - Rybicka et al. Different Physiochemical Properties of Novel Fibre Sources in the Diet of Weaned Pigs Influence Animal Performance, Nutrient Digestibility, and Caecal Fermentation. *Animals* 14(17):2612 (2024). DOI: 10.3390/ani14172612
+  - Uddin et al. Dietary micro-fibrillated cellulose improves growth, reduces diarrhea, modulates gut microbiota, and increases butyrate production in post-weaning piglets. *Scientific Reports* 13:6194 (2023). DOI: 10.1038/s41598-023-33291-z
+
+## 문의
+
+- 이메일: bowon26@gmail.com
+- 문의 페이지: https://allpro-feed.netlify.app/#contact
+- 주소: 경기도 시흥시 서울대학로264번길 26-16, 1007-R3호
+- 대표: 이보원 (Ph.D.)
+
+## 사이트 안내
+
+- robots.txt: https://allpro-feed.netlify.app/robots.txt
+- sitemap.xml: https://allpro-feed.netlify.app/sitemap.xml
